@@ -17,37 +17,5 @@
  * @documentation https://github.com/Nicola1971/DashboardTab/
  * @reportissues https://github.com/Nicola1971/DashboardTab/issues
  */
-
-if ($modx->event->name !== 'OnManagerTopPrerender') {
-    return;
-}
-// EvoFLAT has its own option for this tab
-if ($modx->getConfig('manager_theme') === 'EvoFLAT') {
-    return;
-}
-
-$tabMode = isset($tabMode) ? $tabMode : 'show';
-$emptyBar = isset($emptyBar) ? $emptyBar : 'hide';
-
-if ($tabMode === 'hide') {
-    // the page of the dashboard stays: it is opened from the main menu
-    $css = '#main #evo-tab-home { display: none !important; }';
-    if ($emptyBar !== 'show') {
-        $css .= '
-#main .evo-tab-row:not(:has(.tab:not(#evo-tab-home))) { display: none; }
-#main .evo-tab-row:not(:has(.tab:not(#evo-tab-home))) ~ .evo-tab-page { top: 0; }';
-    }
-    $modx->event->output("\n<!-- DashboardTab -->\n<style>\n" . $css . "\n</style>\n");
-    return;
-}
-
-// Evo 3.5 hides the tab with a style in the element, which only a script can remove
-$modx->event->output('
-<!-- DashboardTab -->
-<script>
-document.addEventListener("DOMContentLoaded", function () {
-    var tab = document.getElementById("evo-tab-home");
-    if (tab) { tab.style.removeProperty("display"); }
-});
-</script>
-');
+// Run the main code
+include(MODX_BASE_PATH . 'assets/plugins/dashboardtab/dashboardtab.php');

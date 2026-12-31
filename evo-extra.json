@@ -4,5 +4,6 @@
   "name_in_evo": "DashboardTab",
   "category": "Manager",
   "description": "Show or hide the Dashboard tab (home icon) in the global tabs of the manager. For EVO 1.4.x, 3.x and 3.5.x",
-  "author": "Nicola1971"
+  "author": "Nicola1971",
+  "image": "assets/plugins/dashboardtab/thumb.webp"
 }
