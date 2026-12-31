@@ -5,6 +5,8 @@ Plugin for Evolution CMS: show or hide the **Dashboard tab** (the one with the h
 Evo 3.5 no longer shows this tab, and the dashboard is opened only from the main menu. This plugin brings it back.
 In the versions that still have the tab, the plugin can hide it.
 
+**more info and instructions:** https://www.tattoocms.it/extras/plugins/dashboardtab.html
+
 ## Requirements
 
 - Evolution CMS 1.4.x, 3.x or 3.5.x
